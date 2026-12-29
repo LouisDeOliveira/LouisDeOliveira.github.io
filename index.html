@@ -1,171 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Louis De Oliveira</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap"
-        rel="stylesheet">
-    <script src="https://kit.fontawesome.com/2da9fb3534.js" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Louis De Oliveira</title>
+<meta name="description" content="Louis De Oliveira, PhD student at Ubisoft La Forge and Inria in Bordeaux, working on machine learning for real-time rendering and material appearance.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Louis De Oliveira">
+<meta property="og:description" content="Machine learning for real-time rendering and material appearance. PhD student at Ubisoft La Forge and Inria.">
+<meta property="og:url" content="https://louisdeoliveira.github.io/">
+<link rel="canonical" href="https://louisdeoliveira.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <nav>
-        <h1>Louis De Oliveira</h1>
-        <ul>
-            <li><a href="#bio">Bio</a></li>
-            <li><a href="#research">Research</a></li>
-            <li><a href="#publications">Publications</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#CV">CV</a></li>
+<main>
+  <header>
+    <div>
+      <h1>Louis De Oliveira</h1>
+      <p class="role">PhD student, Ubisoft La Forge and Inria (team MANAO), Bordeaux</p>
+      <p>My research lies at the intersection of machine learning and computer graphics. I work on neural representations of material appearance for real-time rendering, looking for methods that balance quality, performance and memory footprint.</p>
+      <ul class="links">
+        <li><a href="mailto:louisdeoliveira@gmail.com">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=D1ih9foAAAAJ">Google Scholar</a></li>
+        <li><a href="https://github.com/LouisDeOliveira">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/louis-de-oliveira/">LinkedIn</a></li>
+      </ul>
+    </div>
+    <img src="assets/portrait.jpg" width="900" height="900" alt="Portrait of Louis De Oliveira">
+  </header>
 
+  <section>
+    <h2>Publications</h2>
+    <article>
+      <div class="thumb"><img src="assets/hybrid-brdf.webp" width="1800" height="804" alt="Pewter bust, green cat and gold horse comparing GGX with the hybrid model"></div>
+      <div>
+        <h3><a href="https://ubisoft-laforge.github.io/world/hybridrdf/">A Hybrid Neural-Microfacet BRDF Model for Real-Time Rendering</a></h3>
+        <p><b>Louis De Oliveira</b>, Anastasia Karpova, Georges Nader, Antoine Houdard, Pierre Mézières, Damien Rioux-Lavoie, Romain Pacanowski</p>
+        <p><i>Computer Graphics Forum (EGSR), 2026</i></p>
+        <ul class="links">
+          <li><a href="https://ubisoft-laforge.github.io/world/hybridrdf/">Project page</a></li>
+          <li><a href="https://arxiv.org/abs/2608.09604">arXiv</a></li>
+          <li><a href="https://doi.org/10.1111/cgf.70540">DOI</a></li>
+          <li><a href="assets/bib/hybridbrdf.bib" download>BibTeX</a></li>
         </ul>
-    </nav>
+      </div>
+    </article>
+    <article>
+      <!-- Cropped from Fig. 1 of the paper (doi:10.1364/OE.587877), CC BY 4.0 -->
+      <div class="thumb"><img src="assets/la-coupole.webp" width="1996" height="621" alt="The La Coupole dome: a robot arm carrying a 3D scanner, then a camera, over a sample lit by LEDs"></div>
+      <div>
+        <h3><a href="https://doi.org/10.1364/OE.587877">La Coupole: an SVBRDF measurement device for large and non-planar objects</a></h3>
+        <p>Antoine Lucat, Pierre Mézières, François Margall, <b>Louis De Oliveira</b>, Marjorie Paillet, Arnaud Tizon, Pierre Bénard, Romain Pacanowski</p>
+        <p><i>Optics Express 34(7), 2026</i></p>
+        <ul class="links">
+          <li><a href="https://doi.org/10.1364/OE.587877">DOI</a></li>
+          <li><a href="assets/bib/lacoupole.bib" download>BibTeX</a></li>
+        </ul>
+      </div>
+    </article>
+    <article>
+      <div class="thumb"><img src="assets/neural-materials.webp" width="1065" height="479" alt="Pipeline from block-compressed neural textures to a rendered spray can"></div>
+      <div>
+        <h3><a href="https://gnader.github.io/publications/2024-neural-textures.html">Real-Time Neural Materials using Block-Compressed Features</a></h3>
+        <p>Clément Weinreich, <b>Louis De Oliveira</b>, Antoine Houdard, Georges Nader</p>
+        <p><i>Computer Graphics Forum (Eurographics), 2024</i></p>
+        <ul class="links">
+          <li><a href="https://gnader.github.io/publications/2024-neural-textures.html">Project page</a></li>
+          <li><a href="https://arxiv.org/abs/2311.16121">arXiv</a></li>
+          <li><a href="https://doi.org/10.1111/cgf.15013">DOI</a></li>
+          <li><a href="assets/bib/rtnmbcf.bib" download>BibTeX</a></li>
+        </ul>
+      </div>
+    </article>
+  </section>
 
-    <section id="bio">
-        <div class="bio-img">
-            <img src="assets/avatar.jpg">
-            <div class="bio-socials">
-                <ul>
+  <section>
+    <h2>Experience</h2>
+    <dl>
+      <dt>Now</dt><dd>PhD student, Ubisoft La Forge and Inria, Bordeaux</dd>
+      <dt>2023–2024</dt><dd>Research and development engineer, Ubisoft La Forge, Bordeaux</dd>
+      <dt>2022</dt><dd>Software engineering consultant, Junior CentraleSupélec, Paris</dd>
+    </dl>
+  </section>
 
-                    <li><a href="mailto:louisdeoliveira@gmail.com"><i class="fa-regular fa-envelope"></i></i></a></li>
-                    <li><a href="https://github.com/LouisDeOliveira"><i class="fa-brands fa-github"></i></a></li>
-                    <li><a href="https://www.linkedin.com/in/louis-de-oliveira/"><i
-                                class="fa-brands fa-linkedin"></i></a></li>
-                    <li><a href="https://scholar.google.com/citations?user=D1ih9foAAAAJ"><i
-                                class="fa-brands fa-google-scholar"></i></i></a>
-                    </li>
+  <section>
+    <h2>Education</h2>
+    <dl>
+      <dt>2022–2024</dt><dd>KTH Royal Institute of Technology, Stockholm. Double degree in computer science and engineering, machine learning</dd>
+      <dt>2020–2024</dt><dd>CentraleSupélec, Paris. MSc in computer science and engineering</dd>
+    </dl>
+  </section>
 
-                </ul>
-            </div>
-        </div>
-        <div class="bio-text">
-            <h2>About Me</h2>
-            <p>I am a Research Engineer interested in the field of Machine Learning and more precisely its
-                applications
-                to
-                Real-time Computer Graphics and Computer Vision. The focus of my work is to find rendering methods
-                that
-                sit
-                at a compromise between performance, quality and memory footprint using Machine Learning approaches.
-            </p>
-            <span><a href="./assets/resume.pdf"><i class="fa-solid fa-download"></i></i>Download my CV</a></span>
-        </div>
-
-    </section>
-
-    <section id="research">
-        <h2>Research Interests</h2>
-        <p>Detail your research interests here...</p>
-    </section>
-
-    <section id="publications">
-
-        <h2>Publications</h2>
-
-        <div class="publication">
-            <div class="pub-image">
-                <img src="assets/rtnmbcf.png" />
-            </div>
-            <div class="pub-text">
-                <h2>Real-Time Neural Materials using Block-Compressed Features</h2>
-                <p class="authors">
-                    Clément Weinreich, Louis De Oliveira, Antoine Houdard, Georges Nader</p>
-                <p class="conference"><b>Computer Graphics Forum</b>, 2024</p>
-                <p class="links">
-                    <span><a href="https://arxiv.org/pdf/2311.16121"><i class="fa-regular fa-file"></i>Paper</a></span>
-                    <!-- <span><a href="http://google.com"><i class="fa-solid fa-video"></i>Video</a></span> -->
-                    <span><a href="https://gnader.github.io/publications/2024-neural-textures.html"><i
-                                class="fa-solid fa-link"></i>Page</a></span>
-                    <span><a href="assets/bib/rtnmbcf.bib" download=""><i
-                                class="fa-solid fa-quote-right"></i>Cite</a></span>
-                </p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-    </section>
-
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="publication">
-            <div class="pub-image">
-                <img src="assets/placeholder.png" />
-            </div>
-            <div class="pub-text">
-                <h2>Real-Time Neural Materials using Block-Compressed Features</h2>
-                <p class="authors">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non ante tincidunt, iaculis turpis et,
-                    gravida tortor. Morbi sed tortor eget lacus vehicula fermentum. Nulla at tellus purus. Nulla nec leo
-                    volutpat, dictum mauris ut, elementum erat. </p>
-                <p class="conference">conference Name, Year</p>
-                <p class="links">
-                    <span><a href="http://google.com"><i class="fa-regular fa-file"></i>Paper</a></span>
-                    <span><a href="http://google.com"><i class="fa-solid fa-video"></i>Video</a></span>
-                    <span><a href="http://google.com"><i class="fa-solid fa-link"></i>Page</a></span>
-                    <span><a href="http://google.com"><i class="fa-solid fa-quote-right"></i>Cite</a></span>
-                </p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-    </section>
-
-    <section id="CV">
-        <h2>CV</h2>
-
-        <h3>Experience</h3>
-
-        <div class="experience">
-            <div class="exp-title">
-                <i class="fa-solid fa-suitcase"></i>
-                <p>Ubisoft La Forge</p>
-            </div>
-            <div class="exp-desc">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non ante tincidunt, iaculis turpis et,
-                    gravida tortor. Morbi sed tortor eget lacus vehicula fermentum. Nulla at tellus purus. Nulla nec leo
-                    volutpat, dictum mauris ut, elementum erat. </p>
-            </div>
-        </div>
-
-        <h3>Education</h3>
-        <div class="experience">
-            <div class="exp-title">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <p>CentraleSupélec</p>
-            </div>
-            <div class="exp-desc">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non ante tincidunt, iaculis turpis et,
-                    gravida tortor. Morbi sed tortor eget lacus vehicula fermentum. Nulla at tellus purus. Nulla nec leo
-                    volutpat, dictum mauris ut, elementum erat. </p>
-            </div>
-        </div>
-
-        <div class="experience">
-            <div class="exp-title">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <p>KTH - Royal Institute of Technology</p>
-            </div>
-            <div class="exp-desc">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non ante tincidunt, iaculis turpis et,
-                    gravida tortor. Morbi sed tortor eget lacus vehicula fermentum. Nulla at tellus purus. Nulla nec leo
-                    volutpat, dictum mauris ut, elementum erat. </p>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2024 Louis De Oliveira.</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <footer>© 2026 Louis De Oliveira. La Coupole image cropped from <a href="https://doi.org/10.1364/OE.587877">Lucat et al. 2026</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</footer>
+</main>
 </body>
-
 </html>
